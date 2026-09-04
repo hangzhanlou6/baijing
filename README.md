@@ -1,5 +1,7 @@
 # 白鲸加速器：把追剧、开黑和听歌放到同一张路线图上
 
+官网：[www.whitewhalejiasu.online](https://www.whitewhalejiasu.online)
+
 [![白鲸加速器站点预览](assets/og-image.png)](https://www.whitewhalejiasu.online)
 
 有些机场介绍只说“高速”“稳定”，看完还是不知道该选哪条线。白鲸加速器的落地页更直白：先把常用目的地摆出来，再按日常场景去选。韩国、日本、美国、德国、新加坡五个方向都写在页面上，追剧、开黑、听歌时不用在一堆模糊的“全球节点”里猜。
